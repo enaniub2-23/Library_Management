@@ -3,7 +3,6 @@ package utility;
 import nonuser.*;
 import user.LibraryMember;
 import java.io.File;
-import java.lang.reflect.Member;
 import java.time.LocalDate;
 
 public class DummyDataGenerator {
@@ -17,7 +16,7 @@ public class DummyDataGenerator {
         createDummyInvoices();
     }
 
-    // 1. Sample Books for Librarian (Goals 1-6)
+
     private static void createDummyBooks() {
         if (!new File("Books.bin").exists()) {
             BinaryFileHandler.appendObject("Books.bin",
@@ -26,6 +25,12 @@ public class DummyDataGenerator {
                     new Book("9780132350884", "Clean Code", "Robert C. Martin", "Software Engineering", 3, 950.0));
             BinaryFileHandler.appendObject("Books.bin",
                     new Book("9780201633610", "Design Patterns", "Erich Gamma", "Computer Science", 2, 1100.0));
+            BinaryFileHandler.appendObject("Books.bin",
+                    new Book("9780451524935", "1984", "George Orwell", "Dystopian", 4, 650.0));
+            BinaryFileHandler.appendObject("Books.bin",
+                    new Book("9780441172719", "Dune", "Frank Herbert", "Science Fiction", 6, 850.0));
+            BinaryFileHandler.appendObject("Books.bin",
+                    new Book("9780062316097", "Sapiens", "Yuval Noah Harari", "Philosophy", 3, 900.0));
         }
     }
 
@@ -72,6 +77,61 @@ public class DummyDataGenerator {
                             LocalDate.now().plusYears(2),
                             0
                     ));
+            BinaryFileHandler.appendObject("Members.bin",
+                    new LibraryMember(
+                            1004,
+                            2001445566778L,
+                            "Tanvir Hasan",
+                            "01644444444",
+                            "tanvir@email.com",
+                            "pass321",
+                            "CARD-1004",
+                            "Student",
+                            LocalDate.now().plusMonths(8),
+                            2
+                    ));
+
+            BinaryFileHandler.appendObject("Members.bin",
+                    new LibraryMember(
+                            1005,
+                            1997889900112L,
+                            "Farhana Akter",
+                            "01555555555",
+                            "farhana@email.com",
+                            "pass654",
+                            "CARD-1005",
+                            "Regular",
+                            LocalDate.now().minusDays(10), // মেয়াদ শেষ (Expired) — রিনিউ টেস্ট করার জন্য
+                            0
+                    ));
+
+            BinaryFileHandler.appendObject("Members.bin",
+                    new LibraryMember(
+                            1006,
+                            1996334455667L,
+                            "Sajidul Islam",
+                            "01766666666",
+                            "sajid@email.com",
+                            "pass987",
+                            "CARD-1006",
+                            "Premium",
+                            LocalDate.now().plusYears(3),
+                            3
+                    ));
+
+            BinaryFileHandler.appendObject("Members.bin",
+                    new LibraryMember(
+                            1007,
+                            2002778899001L,
+                            "Mahiya Rahman",
+                            "01877777777",
+                            "mahiya@email.com",
+                            "pass111",
+                            "CARD-1007",
+                            "Student",
+                            LocalDate.now().plusDays(15),
+                            1
+                    ));
         }
     }
 
@@ -92,6 +152,10 @@ public class DummyDataGenerator {
                     new Loantransaction("TX-101", 1001, "9780134685991", LocalDate.now().minusDays(5), LocalDate.now().plusDays(9), "ISSUED"));
             BinaryFileHandler.appendObject("Transactions.bin",
                     new Loantransaction("TX-102", 1002, "9780201633610", LocalDate.now().minusDays(20), LocalDate.now().minusDays(6), "OVERDUE"));
+            BinaryFileHandler.appendObject("Transactions.bin",
+                    new Loantransaction("TX-103", 1001, "9780451524935", LocalDate.now().minusDays(30), LocalDate.now().minusDays(16), "RETURNED"));
+            BinaryFileHandler.appendObject("Transactions.bin",
+                    new Loantransaction("TX-104", 1001, "9780441172719", LocalDate.now().minusDays(15), LocalDate.now().minusDays(2), "RETURNED"));
         }
     }
 

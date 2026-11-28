@@ -8,9 +8,11 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
 import nonuser.Book;
 import utility.AlertGenerator;
+import utility.BinaryFileHandler;
 import utility.SceneSwitchingHelper;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 public class searchBookController {
     @javafx.fxml.FXML
@@ -53,5 +55,21 @@ public class searchBookController {
             AlertGenerator.showAlert("Error", "Title, Author, and Genre cannot be empty.");
             return;
         }
+
+        tableView.getItems().clear();
+        ArrayList<Book> bookList = BinaryFileHandler.readAll("Books.bin");
+
+        for (Book book : bookList) {
+            if (book.getTitle().equalsIgnoreCase(title)
+                    && book.getAuthor().equalsIgnoreCase(author)
+                    && book.getCategory().equalsIgnoreCase(genre)) {
+                tableView.getItems().add(book);
+            }
+        }
+
+        if (tableView.getItems().isEmpty()) {
+            AlertGenerator.showAlert("Info", "No books found matching your search criteria.");
+        }
     }
+
 }

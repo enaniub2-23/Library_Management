@@ -6,12 +6,16 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
+import nonuser.Book;
 import nonuser.BorrowBookHistoryHelper;
+import nonuser.Loantransaction;
 import utility.AlertGenerator;
+import utility.BinaryFileHandler;
 import utility.SceneSwitchingHelper;
 
 import java.io.IOException;
 import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class viewBorrowingBookHistoryController {
     @javafx.fxml.FXML
@@ -76,6 +80,37 @@ public class viewBorrowingBookHistoryController {
             return;
         }
 
-        AlertGenerator.showAlert("Success", "Inputs validated! Loading borrowing history...");
+        tableView.getItems().clear();
+
+        ArrayList<Loantransaction> loanList = BinaryFileHandler.readAll("Transactions.bin");
+        ArrayList<Book> bookList = BinaryFileHandler.readAll("Books.bin");
+
+        for (Loantransaction loan : loanList) {
+            if (loan.getMemberId() == memberId
+                    && !loan.getIssueDate().isBefore(startDate)
+                    && !loan.getDueDate().isAfter(endDate)) {
+
+                String bookTitle = "Not Found";
+                for (Book book : bookList) {
+                    if (book.getIsbn().equalsIgnoreCase(loan.getIsbn())) {
+                        bookTitle = book.getTitle();
+                        break;
+                    }
+                }
+
+                BorrowBookHistoryHelper book = new BorrowBookHistoryHelper(
+                        loan.getIsbn(),
+                        bookTitle,
+                        loan.getIssueDate(),
+                        loan.getDueDate(),
+                        loan.getStatus()
+                );
+                tableView.getItems().add(book);
+            }
+        }
+
+        if (tableView.getItems().isEmpty()) {
+            AlertGenerator.showAlert("Info", "No borrowing history found for this member in the selected date range.");
+        }
     }
 }
