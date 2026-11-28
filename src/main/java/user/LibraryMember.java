@@ -4,9 +4,10 @@ import nonuser.Fine;
 import nonuser.Loantransaction;
 import nonuser.Reservation;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 
-public class LibraryMember extends User  {
+public class LibraryMember extends User {
     private String memberCardNo;
     private String membershipType;
     private LocalDate expiryDate;

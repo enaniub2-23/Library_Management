@@ -14,6 +14,7 @@ public class DummyDataGenerator {
         createDummyTransactions();
         createDummyPurchaseOrders();
         createDummyInvoices();
+        createDummyFines();
     }
 
 
@@ -174,6 +175,16 @@ public class DummyDataGenerator {
                     new Invoice("INV-101", "PO-102", 201, 7600.0, false));
             BinaryFileHandler.appendObject("Invoices.bin",
                     new Invoice("INV-102", "PO-103", 201, 5500.0, true));
+        }
+    }
+    private static void createDummyFines() {
+        if (!new File("Fines.bin").exists()) {
+            BinaryFileHandler.appendObject("Fines.bin",
+                    new Fine("FINE-101", 1002, "TX-102", 150.0, false));
+            BinaryFileHandler.appendObject("Fines.bin",
+                    new Fine("FINE-102", 1001, "TX-103", 50.0, true));
+            BinaryFileHandler.appendObject("Fines.bin",
+                    new Fine("FINE-103", 1004, "TX-105", 200.0, false));
         }
     }
 }
