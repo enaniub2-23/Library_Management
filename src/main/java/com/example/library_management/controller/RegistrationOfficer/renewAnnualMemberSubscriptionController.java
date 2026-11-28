@@ -8,8 +8,7 @@ import utility.SceneSwitchingHelper;
 
 import java.io.IOException;
 
-public class renewAnnualMemberSubscriptionController
-{
+public class renewAnnualMemberSubscriptionController {
     @javafx.fxml.FXML
     private TextField memberIdTextField;
     @javafx.fxml.FXML
@@ -17,16 +16,16 @@ public class renewAnnualMemberSubscriptionController
 
     @javafx.fxml.FXML
     public void initialize() {
-        renewalDurationComboBox.getItems().addAll("Three Month "," Six Month","one year");
+        renewalDurationComboBox.getItems().clear();
+        renewalDurationComboBox.getItems().addAll("Three Month", "Six Month", "One Year");
     }
 
     @javafx.fxml.FXML
     public void confirmRenewalButtonOnAction(ActionEvent actionEvent) {
         String memberIdText = memberIdTextField.getText().trim();
-        String duration = renewalDurationComboBox.getValue();
+        String duration = renewalDurationComboBox.getValue().trim();
 
-
-        if (memberIdText.isEmpty() || duration.isEmpty()) {
+        if (memberIdText.isEmpty() || renewalDurationComboBox.getValue() == null) {
             AlertGenerator.showAlert("Error", "Please enter Member ID and select a renewal duration.");
             return;
         }
@@ -44,10 +43,19 @@ public class renewAnnualMemberSubscriptionController
             return;
         }
 
-        AlertGenerator.showAlert("Success", "Annual membership subscription renewed successfully!");
+        if (duration.equals("Three Month")) {
+            AlertGenerator.showAlert("Success", "Member ID " + memberId + " subscription renewed for Three Months!");
+        } else if (duration.equals("Six Month")) {
+            AlertGenerator.showAlert("Success", "Member ID " + memberId + " subscription renewed for Six Months!");
+        } else if (duration.equals("One Year")) {
+            AlertGenerator.showAlert("Success", "Member ID " + memberId + " subscription renewed for One Year!");
+        } else {
+            AlertGenerator.showAlert("Error", "Invalid renewal duration selected.");
+            return;
+        }
 
         memberIdTextField.clear();
-        renewalDurationComboBox.setValue(null);
+        renewalDurationComboBox.getSelectionModel().clearSelection();
     }
 
     @javafx.fxml.FXML
