@@ -1,14 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.BookAcquistionOfficer.verifyReceivedBookShipmentBatchController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="486.0" prefWidth="601.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.verifyReceivedBookShipmentBatchController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="156.0" layoutY="36.0" text="Verify Received Book Shipment Batch">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblPONumber" layoutX="59.0" layoutY="95.0" text="PO Number:" />
+      <ComboBox fx:id="cmbPONumber" layoutX="171.0" layoutY="91.0" prefHeight="25.0" prefWidth="378.0" promptText="Select PO Number" />
+      <Label fx:id="lblReceivedQuantity" layoutX="56.0" layoutY="145.0" text="Received Quantity:" />
+      <TextField fx:id="txtReceivedQuantity" layoutX="169.0" layoutY="141.0" prefHeight="25.0" prefWidth="378.0" promptText="Enter received quantity" />
+      <Label fx:id="lblCondition" layoutX="56.0" layoutY="194.0" text="Condition:" />
+      <ComboBox fx:id="cmbCondition" layoutX="169.0" layoutY="190.0" prefHeight="25.0" prefWidth="378.0" promptText="Select condition" />
+      <Button fx:id="btnApproveDelivery" layoutX="184.0" layoutY="231.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="292.0" text="Approve Delivery" />
+      <Button fx:id="btnConfirmDeliveryApproval" layoutX="184.0" layoutY="278.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="292.0" text="Confirm Delivery Approval" />
+      <Label fx:id="lblConfirmationTitle" layoutX="56.0" layoutY="373.0" text="Confirmation:" />
+      <Label fx:id="lblConfirmation" layoutX="144.0" layoutY="373.0" text="Waiting for confirmation" textFill="#062bff" />
+      <Label fx:id="lblStatusTitle" layoutX="60.0" layoutY="412.0" text="Status:" />
+      <Label fx:id="lblStatus" layoutX="144.0" layoutY="412.0" text="Waiting for action" textFill="#062bff" />
+   </children>
 </AnchorPane>

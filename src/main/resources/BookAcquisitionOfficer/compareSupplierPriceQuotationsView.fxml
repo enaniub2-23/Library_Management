@@ -1,14 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.BookAcquistionOfficer.compareSupplierPriceQuotationsController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="595.0" prefWidth="637.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.compareSupplierPriceQuotationsController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="157.0" layoutY="37.0" text="Compare Supplier Price Quotations">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblRequisitionId" layoutX="40.0" layoutY="89.0" text="Requisition ID:" />
+      <ComboBox fx:id="cmbRequisitionId" layoutX="125.0" layoutY="85.0" prefWidth="150.0" promptText="Select Requisition ID" />
+      <Button fx:id="btnFetchQuotations" layoutX="310.0" layoutY="85.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="297.0" text="Fetch Quotations" />
+      <TableView fx:id="tblQuotationComparison" layoutX="40.0" layoutY="128.0" prefHeight="200.0" prefWidth="567.0">
+        <columns>
+          <TableColumn fx:id="colVendorName" prefWidth="192.0" text="Vendor Name" />
+          <TableColumn fx:id="colPrice" prefWidth="186.0" text="Price" />
+            <TableColumn fx:id="colDeliveryDays" prefWidth="188.0" text="Delivery Days" />
+        </columns>
+      </TableView>
+      <Label fx:id="lblLowestVendorTitle" layoutX="40.0" layoutY="365.0" text="Lowest Quotation Vendor:" />
+      <Label fx:id="lblLowestQuotationTitle" layoutX="40.0" layoutY="413.0" text="Lowest Quotation Price:" />
+      <Label fx:id="lblTotalSavingsTitle" layoutX="41.0" layoutY="457.0" text="Total Savings:" />
+      <Label fx:id="lblLowestVendor" layoutX="200.0" layoutY="365.0" text="Not calculated" />
+      <Label fx:id="lblLowestQuotation" layoutX="200.0" layoutY="413.0" text="Not calculated" />
+      <Label fx:id="lblTotalSavings" layoutX="200.0" layoutY="457.0" text="Not calculated" />
+      <Label fx:id="lblStatusTitle" layoutX="237.0" layoutY="519.0" text="Status:" />
+      <Label fx:id="lblStatus" layoutX="279.0" layoutY="519.0" prefHeight="17.0" prefWidth="142.0" text="Waiting for action" />
+   </children>
 </AnchorPane>
