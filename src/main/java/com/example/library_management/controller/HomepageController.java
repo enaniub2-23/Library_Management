@@ -2,6 +2,7 @@ package com.example.library_management.controller;
 
 import javafx.event.ActionEvent;
 import user.Librarian;
+import utility.DummyDataGenerator;
 import utility.SceneSwitchingHelper;
 
 import java.io.IOException;
@@ -10,6 +11,7 @@ public class HomepageController
 {
     @javafx.fxml.FXML
     public void initialize() {
+        DummyDataGenerator.loadDummyData();
 
     }
 
