@@ -1,14 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.Guest.bookDetailsAndPhysicalRackLocationController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="439.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.Guest.bookDetailsAndPhysicalRackLocationController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="115.0" layoutY="27.0" text="Book Details and Physical Rack Location">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnViewBookDetails" layoutX="202.0" layoutY="64.0" mnemonicParsing="false" onAction="#viewBookDetailsOA" prefHeight="25.0" prefWidth="197.0" text="View Book Details" />
+      <Label fx:id="lblBookSummaryTitle" layoutX="32.0" layoutY="115.0" text="Book Summary" />
+      <TextArea fx:id="txtBookSummary" layoutX="32.0" layoutY="132.0" prefHeight="53.0" prefWidth="538.0" promptText="Book summary will appear here" />
+      <Label fx:id="lblAvailableCopiesTitle" layoutX="43.0" layoutY="203.0" text="Available Copies:" />
+      <Label fx:id="lblAvailableCopies" layoutX="137.0" layoutY="203.0" text="Not loaded" />
+      <Label fx:id="lblTotalCopiesTitle" layoutX="413.0" layoutY="203.0" text="Total Copies:" />
+      <Label fx:id="lblTotalCopies" layoutX="485.0" layoutY="203.0" prefHeight="17.0" prefWidth="83.0" text="Not loaded" />
+      <Label fx:id="lblFloorTitle" layoutX="43.0" layoutY="232.0" text="Floor:" />
+      <Label fx:id="lblFloor" layoutX="75.0" layoutY="232.0" text="Not loaded" />
+      <Label fx:id="lblWingTitle" layoutX="259.0" layoutY="232.0" text="Wing:" />
+      <Label fx:id="lblWing" layoutX="291.0" layoutY="232.0" text="Not loaded" />
+      <Label fx:id="lblRackNumberTitle" layoutX="411.0" layoutY="232.0" text="Rack Number:" />
+      <Label fx:id="lblRackNumber" layoutX="488.0" layoutY="232.0" text="Not loaded" />
+      <ImageView fx:id="imgRackFloorMap" fitHeight="141.0" fitWidth="538.0" layoutX="44.0" layoutY="258.0" pickOnBounds="true" preserveRatio="true" />
+   </children>
 </AnchorPane>

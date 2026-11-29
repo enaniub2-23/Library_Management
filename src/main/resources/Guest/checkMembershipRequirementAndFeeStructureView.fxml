@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.Guest.checkMembershipRequirementAndFeeStructureController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.Guest.checkMembershipRequirementAndFeeStructureController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="93.0" layoutY="36.0" text="Membership Requirements and Fee Structure">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblApplicantCategory" layoutX="179.0" layoutY="91.0" text="Applicant Category:" />
+      <ComboBox fx:id="cmbApplicantCategory" layoutX="293.0" layoutY="87.0" prefHeight="25.0" prefWidth="159.0" promptText="Select applicant category" />
+      <Button fx:id="btnCalculateFees" layoutX="160.0" layoutY="134.0" mnemonicParsing="false" onAction="#calculateFeesOA" prefHeight="25.0" prefWidth="283.0" text="Calculate Fees" />
+      <Label fx:id="lblMembershipInformation" layoutX="43.0" layoutY="178.0" prefHeight="22.0" prefWidth="190.0" text="Membership Information">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtMembershipDetails" layoutX="43.0" layoutY="208.0" prefHeight="131.0" prefWidth="540.0" promptText="Membership details will appear here" />
+   </children>
 </AnchorPane>

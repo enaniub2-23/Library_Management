@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="486.0" prefWidth="601.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.verifyReceivedBookShipmentBatchController">
    <children>
       <Label fx:id="lblFormTitle" layoutX="156.0" layoutY="36.0" text="Verify Received Book Shipment Batch">
@@ -21,8 +20,8 @@
       <TextField fx:id="txtReceivedQuantity" layoutX="169.0" layoutY="141.0" prefHeight="25.0" prefWidth="378.0" promptText="Enter received quantity" />
       <Label fx:id="lblCondition" layoutX="56.0" layoutY="194.0" text="Condition:" />
       <ComboBox fx:id="cmbCondition" layoutX="169.0" layoutY="190.0" prefHeight="25.0" prefWidth="378.0" promptText="Select condition" />
-      <Button fx:id="btnApproveDelivery" layoutX="184.0" layoutY="231.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="292.0" text="Approve Delivery" />
-      <Button fx:id="btnConfirmDeliveryApproval" layoutX="184.0" layoutY="278.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="292.0" text="Confirm Delivery Approval" />
+      <Button fx:id="btnApproveDelivery" layoutX="184.0" layoutY="231.0" mnemonicParsing="false" onAction="#approveDeliveryOA" prefHeight="25.0" prefWidth="292.0" text="Approve Delivery" />
+      <Button fx:id="btnConfirmDeliveryApproval" layoutX="184.0" layoutY="278.0" mnemonicParsing="false" onAction="#confirmDeliveryApprovalOA" prefHeight="25.0" prefWidth="292.0" text="Confirm Delivery Approval" />
       <Label fx:id="lblConfirmationTitle" layoutX="56.0" layoutY="373.0" text="Confirmation:" />
       <Label fx:id="lblConfirmation" layoutX="144.0" layoutY="373.0" text="Waiting for confirmation" textFill="#062bff" />
       <Label fx:id="lblStatusTitle" layoutX="60.0" layoutY="412.0" text="Status:" />

@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="631.0" prefWidth="832.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.manageSupplierAndVendorContactRecordsController">
    <children>
       <Label fx:id="lblFormTitle" layoutX="203.0" layoutY="39.0" text="Manage Supplier and Vendor Contact Records">
@@ -22,9 +21,9 @@
       <TextField fx:id="txtEmail" layoutX="582.0" layoutY="103.0" promptText="Enter email address" />
       <Label fx:id="lblPhone" layoutX="68.0" layoutY="152.0" text="Phone Number:" />
       <TextField fx:id="txtPhone" layoutX="160.0" layoutY="148.0" promptText="Enter phone number" />
-      <Button fx:id="btnValidateContact" layoutX="68.0" layoutY="222.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="161.0" text="Validate Contact Info" />
-      <Button fx:id="btnCheckDuplicate" layoutX="336.0" layoutY="222.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="161.0" text="Check Duplicate Supplier" />
-      <Button fx:id="btnSaveVendor" layoutX="590.0" layoutY="222.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="161.0" text="Save Vendor Record" />
+      <Button fx:id="btnValidateContactInfo" layoutX="68.0" layoutY="222.0" mnemonicParsing="false" onAction="#validateContactInfoOA" prefHeight="25.0" prefWidth="161.0" text="Validate Contact Info" />
+      <Button fx:id="btnCheckDuplicateSupplier" layoutX="336.0" layoutY="222.0" mnemonicParsing="false" onAction="#checkDuplicateSupplierOA" prefHeight="25.0" prefWidth="161.0" text="Check Duplicate Supplier" />
+      <Button fx:id="btnSaveVendorRecord" layoutX="590.0" layoutY="222.0" mnemonicParsing="false" onAction="#saveVendorRecordOA" prefHeight="25.0" prefWidth="161.0" text="Save Vendor Record" />
       <TableView fx:id="tblSuppliers" layoutX="68.0" layoutY="281.0" prefHeight="200.0" prefWidth="691.0">
         <columns>
           <TableColumn fx:id="colSupplierId" prefWidth="179.0" text="Supplier ID" />
