@@ -1,14 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.effect.Light.Distant?>
+<?import javafx.scene.effect.Lighting?>
+<?import javafx.scene.effect.Shadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.AccountOfficer.AccountOfficerDashboardController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="569.0" prefWidth="541.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.AccountOfficer.AccountOfficerDashboardController">
+    <children>
+        <Button layoutX="244.0" layoutY="26.0" mnemonicParsing="false" onAction="#libraryManagementSystemOA" prefHeight="30.0" prefWidth="202.0" style="-fx-background-color: pink; -fx-background-radius: 5;" text="Library ManageMent System">
+            <font>
+                <Font name="Arial Bold" size="13.0" />
+            </font>
+            <effect>
+                <Lighting>
+                    <bumpInput>
+                        <Shadow />
+                    </bumpInput>
+                    <light>
+                        <Light.Distant>
+                            <color>
+                                <Color red="1.0" green="0.03703703731298447" blue="0.9197530746459961" />
+                            </color>
+                        </Light.Distant>
+                    </light>
+                </Lighting>
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+        <Button layoutX="6.0" layoutY="57.0" mnemonicParsing="false" onAction="#calculateOverdueFinesOA" prefHeight="44.0" prefWidth="194.0" text="calculate overdue fines" />
+        <Button layoutX="5.0" layoutY="103.0" mnemonicParsing="false" onAction="#fineforDamagedOA" prefHeight="44.0" prefWidth="194.0" text="Fine For damaged" />
+        <Button layoutX="6.0" layoutY="150.0" mnemonicParsing="false" onAction="#collectFinePaymentsOA" prefHeight="44.0" prefWidth="194.0" text="Collect Fine payments" />
+        <Button layoutX="6.0" layoutY="196.0" mnemonicParsing="false" onAction="#generateMoneyReceiptOA" prefHeight="44.0" prefWidth="194.0" text="Generate money reciept" />
+        <Button layoutX="6.0" layoutY="243.0" mnemonicParsing="false" onAction="#clearMemberFinancialStandingOA" prefHeight="44.0" prefWidth="194.0" text="Clear member financial standing" />
+        <Button layoutX="6.0" layoutY="290.0" mnemonicParsing="false" onAction="#flagDelinquentAccountOA" prefHeight="44.0" prefWidth="194.0" text="Flag delinquent Account" />
+        <Button layoutX="6.0" layoutY="339.0" mnemonicParsing="false" onAction="#processFineWaiverOA" prefHeight="44.0" prefWidth="194.0" text="Process fine Waiver" />
+        <Button layoutX="6.0" layoutY="387.0" mnemonicParsing="false" onAction="#auditAndSettleSupplierInvoicesOA" prefHeight="44.0" prefWidth="194.0" text="Audit &amp; settle supplier invoices" />
+        <Button layoutX="253.0" layoutY="287.0" mnemonicParsing="false" onAction="#logOutOA" prefHeight="44.0" prefWidth="194.0" style="-fx-background-color: pink;" text="Log out" />
+    </children>
 </AnchorPane>

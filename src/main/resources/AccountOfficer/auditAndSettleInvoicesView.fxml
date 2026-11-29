@@ -1,14 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.AccountOfficer.AuditAndSettleInvoicesController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="528.0" prefWidth="766.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.AccountOfficer.AuditAndSettleInvoicesController">
+   <children>
+      <Label layoutX="204.0" layoutY="14.0" prefHeight="68.0" prefWidth="402.0" text="        Audit &amp; Settle supplier Invoices">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="settlementConfirmationOutputLabel" layoutX="54.0" layoutY="406.0" prefHeight="55.0" prefWidth="659.0" text="Display Settlement Confirmation :" />
+      <TableView fx:id="TableView" layoutX="75.0" layoutY="102.0" prefHeight="200.0" prefWidth="553.0">
+        <columns>
+          <TableColumn fx:id="invoiceIdTableColomn" prefWidth="135.19998168945312" text="Invoice Id" />
+          <TableColumn fx:id="poNumberTableColomn" prefWidth="148.00001525878906" text="PO Number " />
+            <TableColumn fx:id="amountTableColomn" prefWidth="107.20001220703125" text="Amount" />
+            <TableColumn fx:id="statusTableColomn" prefWidth="164.0" text="status" />
+        </columns>
+      </TableView>
+      <Button fx:id="approveSettlementOA" layoutX="300.0" layoutY="332.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="245.0" text="Approve Settlement" />
+   </children>
 </AnchorPane>

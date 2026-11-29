@@ -1,14 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.AccountOfficer.ClearMemberFinancialStandingController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.AccountOfficer.ClearMemberFinancialStandingController">
+   <children>
+      <Label layoutX="144.0" layoutY="14.0" prefHeight="54.0" prefWidth="338.0" text="    Clear member financial standing">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="89.0" prefHeight="18.0" prefWidth="150.0" text="Enter member Id :" />
+      <TextField fx:id="memberIdTF" layoutX="225.0" layoutY="86.0" />
+      <Button layoutX="123.0" layoutY="143.0" mnemonicParsing="false" onAction="#clearAccountOA" prefHeight="26.0" prefWidth="268.0" text="Clear Account" />
+      <Label fx:id="accountClearanceLabel" layoutX="67.0" layoutY="220.0" prefHeight="71.0" prefWidth="379.0" text="Display account clearance confirmation :" />
+   </children>
 </AnchorPane>

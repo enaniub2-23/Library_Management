@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.AccountOfficer.CollectCounterCashController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="514.0" prefWidth="672.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.AccountOfficer.CollectCounterCashController">
+   <children>
+      <Label layoutX="117.0" layoutY="14.0" prefHeight="50.0" prefWidth="340.0" text="     &quot;Collect counter cash fine payment&quot;">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="46.0" layoutY="100.0" prefHeight="18.0" prefWidth="135.0" text="Enter member Id :" />
+      <TextField fx:id="memberIdTF" layoutX="186.0" layoutY="96.0" />
+      <Label layoutX="56.0" layoutY="144.0" prefHeight="18.0" prefWidth="135.0" text="Enter Fine Id" />
+      <Label layoutX="56.0" layoutY="179.0" prefHeight="18.0" prefWidth="135.0" text="Cash recieve amount :" />
+      <TextField fx:id="fineIdTF" layoutX="203.0" layoutY="140.0" />
+      <TextField fx:id="recieveAmountTextField" layoutX="222.0" layoutY="175.0" />
+      <Button layoutX="184.0" layoutY="237.0" mnemonicParsing="false" onAction="#collectPaymentOA" prefHeight="26.0" prefWidth="282.0" text="Collect Payment" />
+      <Label fx:id="paymentConfimatiomOutputLabel" layoutX="72.0" layoutY="308.0" prefHeight="72.0" prefWidth="506.0" text="Display payment confirmation &amp; change due :" />
+   </children>
 </AnchorPane>
