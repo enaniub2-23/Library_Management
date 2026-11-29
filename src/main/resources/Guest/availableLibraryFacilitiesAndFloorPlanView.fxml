@@ -1,14 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.Guest.availableLibraryFacilitiesAndFloorPlanController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="406.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.Guest.availableLibraryFacilitiesAndFloorPlanController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="115.0" layoutY="26.0" text="Available Library Facilities and Floor Plan">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSelectFloor" layoutX="38.0" layoutY="79.0" text="Select Floor:" />
+      <ComboBox fx:id="cmbFloor" layoutX="105.0" layoutY="75.0" prefWidth="150.0" promptText="Select floor level" />
+      <Button fx:id="btnValidateFloor" layoutX="273.0" layoutY="75.0" mnemonicParsing="false" onAction="#validateFloorOA" prefHeight="25.0" prefWidth="137.0" text="Validate Floor" />
+      <Button fx:id="btnFetchLayout" layoutX="426.0" layoutY="75.0" mnemonicParsing="false" onAction="#fetchLayoutOA" prefHeight="25.0" prefWidth="137.0" text="Fetch Layout" />
+      <Label fx:id="lblFloorPlanTitle" layoutX="37.0" layoutY="112.0" text="Floor Plan">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="imgFloorMap" fitHeight="82.0" fitWidth="529.0" layoutX="37.0" layoutY="134.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="lblFacilityDetailsTitle" layoutX="38.0" layoutY="233.0" text="Facility Details">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtFacilityDetails" layoutX="37.0" layoutY="264.0" prefHeight="97.0" prefWidth="529.0" promptText="Facility details will appear here" />
+   </children>
 </AnchorPane>

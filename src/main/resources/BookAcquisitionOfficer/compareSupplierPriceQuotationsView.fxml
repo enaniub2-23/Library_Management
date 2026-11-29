@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="595.0" prefWidth="637.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.compareSupplierPriceQuotationsController">
    <children>
       <Label fx:id="lblFormTitle" layoutX="157.0" layoutY="37.0" text="Compare Supplier Price Quotations">
@@ -18,7 +17,7 @@
       </Label>
       <Label fx:id="lblRequisitionId" layoutX="40.0" layoutY="89.0" text="Requisition ID:" />
       <ComboBox fx:id="cmbRequisitionId" layoutX="125.0" layoutY="85.0" prefWidth="150.0" promptText="Select Requisition ID" />
-      <Button fx:id="btnFetchQuotations" layoutX="310.0" layoutY="85.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="297.0" text="Fetch Quotations" />
+      <Button fx:id="btnFetchQuotations" layoutX="310.0" layoutY="85.0" mnemonicParsing="false" onAction="#fetchQuotationsOA" prefHeight="25.0" prefWidth="297.0" text="Fetch Quotations" />
       <TableView fx:id="tblQuotationComparison" layoutX="40.0" layoutY="128.0" prefHeight="200.0" prefWidth="567.0">
         <columns>
           <TableColumn fx:id="colVendorName" prefWidth="192.0" text="Vendor Name" />
