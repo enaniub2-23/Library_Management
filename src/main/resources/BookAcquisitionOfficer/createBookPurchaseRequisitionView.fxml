@@ -9,7 +9,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="656.0" prefWidth="799.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.createBookPurchaseRequisitionController">
    <children>
       <Label fx:id="lblFormTitle" layoutX="240.0" layoutY="28.0" prefHeight="28.0" prefWidth="320.0" text="Create Book Purchase Requisition">
@@ -18,18 +17,18 @@
          </font>
       </Label>
       <Label fx:id="lblTitle" layoutX="89.0" layoutY="90.0" prefHeight="17.0" prefWidth="61.0" text="Book Title:" />
-      <TextField fx:id="txtTitle" layoutX="150.0" layoutY="86.0" promptText="Enter book title" />
+      <TextField fx:id="txtTitle" layoutX="179.0" layoutY="86.0" promptText="Enter book title" />
       <Label fx:id="lblAuthor" layoutX="428.0" layoutY="90.0" prefHeight="17.0" prefWidth="81.0" text="Author Name:" />
       <TextField fx:id="txtAuthor" layoutX="509.0" layoutY="86.0" promptText="Enter author name" />
       <Label fx:id="lblCategory" layoutX="89.0" layoutY="146.0" text="Category:" />
-      <ComboBox fx:id="cmbCategory" layoutX="150.0" layoutY="142.0" prefWidth="150.0" promptText="Select category" />
+      <ComboBox fx:id="cmbCategory" layoutX="179.0" layoutY="142.0" prefWidth="150.0" promptText="Select category" />
       <Label fx:id="lblQuantity" layoutX="453.0" layoutY="146.0" text="Quantity:" />
       <TextField fx:id="txtQuantity" layoutX="509.0" layoutY="142.0" promptText="Enter quantity" />
       <Label fx:id="lblEstimatedPrice" layoutX="89.0" layoutY="196.0" text="Estimated Price:" />
-      <TextField fx:id="txtEstimatedPrice" layoutX="184.0" layoutY="192.0" promptText="Enter estimated price" />
-      <Button fx:id="btnValidateQuantities" layoutX="89.0" layoutY="254.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="140.0" text="Validate" />
-      <Button fx:id="btnCheckCatalog" layoutX="330.0" layoutY="254.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="140.0" text="Check Catalog" />
-      <Button fx:id="btnSubmitRequisition" layoutX="583.0" layoutY="254.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="140.0" text="Submit Requisition" />
+      <TextField fx:id="txtEstimatedPrice" layoutX="179.0" layoutY="192.0" promptText="Enter estimated price" />
+      <Button fx:id="btnValidateQuantities" layoutX="89.0" layoutY="254.0" mnemonicParsing="false" onAction="#validateQuantitiesOA" prefHeight="25.0" prefWidth="140.0" text="Validate Quantities" />
+      <Button fx:id="btnCheckCatalog" layoutX="330.0" layoutY="254.0" mnemonicParsing="false" onAction="#checkCatalogOA" prefHeight="25.0" prefWidth="140.0" text="Check Catalog" />
+      <Button fx:id="btnSubmitRequisition" layoutX="583.0" layoutY="254.0" mnemonicParsing="false" onAction="#submitRequisitionOA" prefHeight="25.0" prefWidth="140.0" text="Submit Requisition" />
       <Label fx:id="lblStatusTitle" layoutX="85.0" layoutY="548.0" text="Status:" />
       <Label fx:id="lblStatus" layoutX="129.0" layoutY="548.0" text="Waiting for action" textFill="#152fa3" />
       <TableView fx:id="tblRequisitions" layoutX="85.0" layoutY="308.0" prefHeight="200.0" prefWidth="639.0">

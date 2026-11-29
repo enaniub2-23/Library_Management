@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.library_management.controller.Guest.checkLibraryOpeningHoursAndScheduleController"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.Guest.checkLibraryOpeningHoursAndScheduleController">
+   <children>
+      <Label fx:id="lblFormTitle" layoutX="175.0" layoutY="38.0" text="Opening Hours &amp; Schedule">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSelectDate" layoutX="40.0" layoutY="100.0" text="Select Date:" />
+      <DatePicker fx:id="dpScheduleDate" layoutX="106.0" layoutY="96.0" promptText="Select a date" />
+      <Button fx:id="btnFetchSchedule" layoutX="324.0" layoutY="96.0" mnemonicParsing="false" onAction="#fetchScheduleOA" prefHeight="25.0" prefWidth="244.0" text="Fetch Schedule" />
+      <Label fx:id="lblOpeningHoursTitle" layoutX="43.0" layoutY="153.0" text="Opening Hours:" />
+      <Label fx:id="lblClosingHoursTitle" layoutX="43.0" layoutY="200.0" text="Closing Hours:" />
+      <Label fx:id="lblBreakTimesTitle" layoutX="43.0" layoutY="252.0" text="LabBreak Times:" />
+      <Label fx:id="lblHolidayNoticeTitle" layoutX="43.0" layoutY="316.0" text="Holiday Notice:" />
+      <Label fx:id="lblOpeningHours" layoutX="145.0" layoutY="153.0" text="Not loaded" />
+      <Label fx:id="lblClosingHours" layoutX="145.0" layoutY="200.0" text="Not loaded" />
+      <Label fx:id="lblBreakTimes" layoutX="145.0" layoutY="252.0" text="Not loaded" />
+      <Label fx:id="lblHolidayNotice" layoutX="145.0" layoutY="316.0" text="Not loaded" />
+   </children>
 </AnchorPane>

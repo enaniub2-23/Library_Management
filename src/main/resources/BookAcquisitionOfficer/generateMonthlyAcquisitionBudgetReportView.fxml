@@ -12,7 +12,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="630.0" prefWidth="673.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.library_management.controller.BookAcquistionOfficer.generateMonthlyAcquisitionBudgetReportController">
    <children>
       <Label fx:id="lblFormTitle" layoutX="122.0" layoutY="27.0" text="Generate Monthly Acquisition Budget Report">
@@ -24,7 +23,7 @@
       <ComboBox fx:id="cmbMonth" layoutX="82.0" layoutY="80.0" prefWidth="150.0" promptText="Select Month" />
       <Label fx:id="lblYear" layoutX="254.0" layoutY="84.0" text="Year:" />
       <ComboBox fx:id="cmbYear" layoutX="288.0" layoutY="80.0" prefWidth="150.0" promptText="Select Year" />
-      <Button fx:id="btnGenerateReport" layoutX="452.0" layoutY="80.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="208.0" text="Generate Report" />
+      <Button fx:id="btnGenerateReport" layoutX="452.0" layoutY="80.0" mnemonicParsing="false" onAction="#generateReportOA" prefHeight="25.0" prefWidth="208.0" text="Generate Report" />
       <TableView fx:id="tblMonthlyReport" layoutX="36.0" layoutY="126.0" prefHeight="200.0" prefWidth="626.0">
         <columns>
           <TableColumn fx:id="colPONumber" prefWidth="148.0" text="PO Number" />
