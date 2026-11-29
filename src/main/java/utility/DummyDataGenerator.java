@@ -93,23 +93,9 @@ public class DummyDataGenerator {
                                 LocalDate.now().plusMonths(8),
                                 2
                         ));
-
-                BinaryFileHandler.appendObject("Members.bin",
-                        new LibraryMember(
-                                1005,
-                                1997889900,
-                                "Farhana Akter",
-                                "01555555555",
-                                "farhana@email.com",
-                                "pass654",
-                                "CARD-1005",
-                                "Regular",
-                                LocalDate.now().minusDays(10),
-                                0
-                        ));
             }
-        }
 
+        }
 
 
 

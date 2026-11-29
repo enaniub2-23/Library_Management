@@ -15,10 +15,14 @@
       <Text layoutX="40.0" layoutY="82.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NID:" />
       <TextField fx:id="phoneTextField" layoutX="85.0" layoutY="106.0" />
       <Text layoutX="24.0" layoutY="166.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Address :" />
-      <TextArea fx:id="addressTextArea" layoutX="85.0" layoutY="142.0" prefHeight="43.0" prefWidth="200.0" />
+      <TextArea fx:id="addressTextArea" layoutX="85.0" layoutY="142.0" prefHeight="16.0" prefWidth="200.0" />
       <Button layoutX="26.0" layoutY="332.0" mnemonicParsing="false" onAction="#backToDashBoardButtonOnAction" prefHeight="53.0" prefWidth="180.0" style="-fx-background-color: pink;" text="Back To Dashboard" />
-      <Button layoutX="33.0" layoutY="273.0" mnemonicParsing="false" onAction="#validateAndConfirmRegistrationButtonOnAction" prefHeight="26.0" prefWidth="222.0" text="Validate And Confirm Registration" />
-      <Text layoutX="15.0" layoutY="222.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Member ID :" />
-      <TextField fx:id="memberIdTextField" layoutX="88.0" layoutY="205.0" />
+      <Button layoutX="14.0" layoutY="299.0" mnemonicParsing="false" onAction="#validateAndConfirmRegistrationButtonOnAction" prefHeight="26.0" prefWidth="222.0" text="Validate And Confirm Registration" />
+      <Text layoutX="15.0" layoutY="211.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Member ID :" />
+      <TextField fx:id="memberIdTextField" layoutX="88.0" layoutY="194.0" />
+      <Text layoutX="20.0" layoutY="241.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password :" />
+      <Text layoutX="29.0" layoutY="269.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CARD :" />
+      <TextField fx:id="passwordTextField" layoutX="86.0" layoutY="224.0" />
+      <TextField fx:id="cardNoTextField" layoutX="85.0" layoutY="254.0" />
    </children>
 </AnchorPane>
