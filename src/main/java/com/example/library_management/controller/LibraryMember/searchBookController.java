@@ -38,6 +38,13 @@ public class searchBookController {
         titleTableViewColumn.setCellValueFactory(new PropertyValueFactory<>("title"));
         authorTableViewColumn.setCellValueFactory(new PropertyValueFactory<>("author"));
         genreTableViewColumn.setCellValueFactory(new PropertyValueFactory<>("category"));
+
+        ArrayList<Book> bookList1 = BinaryFileHandler.readAll("Books.bin");
+
+        for(Book book : bookList1) {
+            tableView.getItems().add(book);
+        }
+
     }
 
     @javafx.fxml.FXML

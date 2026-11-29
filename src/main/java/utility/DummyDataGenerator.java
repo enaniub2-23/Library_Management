@@ -18,7 +18,7 @@ public class DummyDataGenerator {
     }
 
 
-    private static void createDummyBooks() {
+    public static void createDummyBooks() {
         if (!new File("Books.bin").exists()) {
             BinaryFileHandler.appendObject("Books.bin",
                     new Book("9780134685991", "Effective Java", "Joshua Bloch", "Programming", 5, 1200.0));
@@ -35,106 +35,81 @@ public class DummyDataGenerator {
         }
     }
 
-    private static void createDummyMembers() {
-        if (!new File("Members.bin").exists()) {
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1001,
-                            1998123456789L,
-                            "Rahim Uddin",
-                            "01711111111",
-                            "rahim@email.com",
-                            "pass123",
-                            "CARD-1001",
-                            "Regular",
-                            LocalDate.now().plusYears(1),
-                            1
-                    ));
 
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1002,
-                            1999987654321L,
-                            "Karim Ahmed",
-                            "01822222222",
-                            "karim@email.com",
-                            "pass456",
-                            "CARD-1002",
-                            "Student",
-                            LocalDate.now().plusMonths(6),
-                            1
-                    ));
+        public static void createDummyMembers() {
+            if (!new File("Members.bin").exists()) {
+                BinaryFileHandler.appendObject("Members.bin",
+                        new LibraryMember(
+                                1001,
+                                1998123456,
+                                "Rahim Uddin",
+                                "01711111111",
+                                "rahim@email.com",
+                                "pass123",
+                                "CARD-1001",
+                                "Regular",
+                                LocalDate.now().plusYears(1),
+                                1
+                        ));
 
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1003,
-                            2000112233445L,
-                            "Nusrat Jahan",
-                            "01933333333",
-                            "nusrat@email.com",
-                            "pass789",
-                            "CARD-1003",
-                            "Premium",
-                            LocalDate.now().plusYears(2),
-                            0
-                    ));
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1004,
-                            2001445566778L,
-                            "Tanvir Hasan",
-                            "01644444444",
-                            "tanvir@email.com",
-                            "pass321",
-                            "CARD-1004",
-                            "Student",
-                            LocalDate.now().plusMonths(8),
-                            2
-                    ));
+                BinaryFileHandler.appendObject("Members.bin",
+                        new LibraryMember(
+                                1002,
+                                1999987654,
+                                "Karim Ahmed",
+                                "01822222222",
+                                "karim@email.com",
+                                "pass456",
+                                "CARD-1002",
+                                "Student",
+                                LocalDate.now().plusMonths(6),
+                                1
+                        ));
 
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1005,
-                            1997889900112L,
-                            "Farhana Akter",
-                            "01555555555",
-                            "farhana@email.com",
-                            "pass654",
-                            "CARD-1005",
-                            "Regular",
-                            LocalDate.now().minusDays(10), // মেয়াদ শেষ (Expired) — রিনিউ টেস্ট করার জন্য
-                            0
-                    ));
+                BinaryFileHandler.appendObject("Members.bin",
+                        new LibraryMember(
+                                1003,
+                                2000112233,
+                                "Nusrat Jahan",
+                                "01933333333",
+                                "nusrat@email.com",
+                                "pass789",
+                                "CARD-1003",
+                                "Premium",
+                                LocalDate.now().plusYears(2),
+                                0
+                        ));
 
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1006,
-                            1996334455667L,
-                            "Sajidul Islam",
-                            "01766666666",
-                            "sajid@email.com",
-                            "pass987",
-                            "CARD-1006",
-                            "Premium",
-                            LocalDate.now().plusYears(3),
-                            3
-                    ));
+                BinaryFileHandler.appendObject("Members.bin",
+                        new LibraryMember(
+                                1004,
+                                2001445566,
+                                "Tanvir Hasan",
+                                "01644444444",
+                                "tanvir@email.com",
+                                "pass321",
+                                "CARD-1004",
+                                "Student",
+                                LocalDate.now().plusMonths(8),
+                                2
+                        ));
 
-            BinaryFileHandler.appendObject("Members.bin",
-                    new LibraryMember(
-                            1007,
-                            2002778899001L,
-                            "Mahiya Rahman",
-                            "01877777777",
-                            "mahiya@email.com",
-                            "pass111",
-                            "CARD-1007",
-                            "Student",
-                            LocalDate.now().plusDays(15),
-                            1
-                    ));
+                BinaryFileHandler.appendObject("Members.bin",
+                        new LibraryMember(
+                                1005,
+                                1997889900,
+                                "Farhana Akter",
+                                "01555555555",
+                                "farhana@email.com",
+                                "pass654",
+                                "CARD-1005",
+                                "Regular",
+                                LocalDate.now().minusDays(10),
+                                0
+                        ));
+            }
         }
-    }
+
 
 
 
